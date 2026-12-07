@@ -37,7 +37,7 @@
 I create mods for the Minecraft community! Here are my platforms:
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-0_downloads-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/madgique/projects)
-[![Modrinth](https://img.shields.io/badge/Modrinth-67.5k_downloads-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/user/Madgique)
+[![Modrinth](https://img.shields.io/badge/Modrinth-68.0k_downloads-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/user/Madgique)
 
 </div>
 
